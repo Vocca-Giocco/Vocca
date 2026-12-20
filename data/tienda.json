@@ -1,19 +1,19 @@
 {
   "clave": "joseylizseaman",
   "tienda": {
-    "nombre": "Vocca",
-    "eslogan": "Estilo que te representa",
+    "nombre": "WFitLife",
+    "eslogan": "Bonita & Saludable",
     "bannerAviso": "🌸 Envíos a domicilio y recogida en tienda",
-    "moneda": "CUP",
+    "moneda": "USD",
     "porcentajeTransferencia": 30,
     "envioEfectivo": 200,
-    "direccion": "Escribe aquí la dirección de tu tienda",
+    "direccion": "Maloja #212/Manrrique & Campanario/Centro Habana",
     "horario": "Lunes a sábado, 9:00 am – 6:00 pm",
-    "telefono": "Escribe aquí tu número de contacto",
+    "telefono": "+53 63194528",
     "whatsapp": {
-      "dueno": "5350000000",
-      "gestor": "5350000001",
-      "mensajero": "5350000002"
+      "dueno": "+53 63194020",
+      "gestor": "",
+      "mensajero": "+53 53815725"
     }
   },
   "clientesDelMes": {
@@ -148,9 +148,37 @@
         "Gris"
       ],
       "fotos": [
-        "img/conjunto-deportivo.jpg"
+        "img/FB_IMG_1771533152301.jpg"
       ],
-      "nuevo": false,
+      "nuevo": true,
+      "visible": true
+    },
+    {
+      "id": "p1797807424343",
+      "nombre": "Conjunto Deportivo Abrigo de Guanteras y Licra larga",
+      "categoria": "Conjuntos, deportivos",
+      "precio": 25,
+      "descripcion": "Abrigo tipo top, con zipper y Guanteras incluidas en cada manga + Licra Larga elastizada",
+      "caracteristicas": [
+        "2 piezas",
+        "Tela Gruesa",
+        "No transparenta",
+        "Tela transpirable"
+      ],
+      "tallas": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [
+        "Negro",
+        "Rojo vino",
+        "Carmelita"
+      ],
+      "fotos": [
+        "img/file_00000000466481f59d0ca492d7e1d754.png"
+      ],
+      "nuevo": true,
       "visible": true
     }
   ]
