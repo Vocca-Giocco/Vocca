@@ -1,5 +1,5 @@
 {
-  "clave": "cambiar-esta-clave",
+  "clave": "joseylizseaman",
   "tienda": {
     "nombre": "Vocca",
     "eslogan": "Estilo que te representa",
@@ -20,11 +20,31 @@
     "mes": "Noviembre 2026",
     "reglas": "Cada mes premiamos a nuestras 5 clientas más fieles según sus compras entregadas. Los regalos se entregan junto con su pedido.",
     "ganadores": [
-      { "nombre": "", "regalo": "Bolso de mano", "valorUSD": 25 },
-      { "nombre": "", "regalo": "Perfume 50 ml", "valorUSD": 20 },
-      { "nombre": "", "regalo": "Set de aretes", "valorUSD": 15 },
-      { "nombre": "", "regalo": "Pañoleta de seda", "valorUSD": 12 },
-      { "nombre": "", "regalo": "Caja de regalo sorpresa", "valorUSD": 10 }
+      {
+        "nombre": "",
+        "regalo": "Bolso de mano",
+        "valorUSD": 25
+      },
+      {
+        "nombre": "",
+        "regalo": "Perfume 50 ml",
+        "valorUSD": 20
+      },
+      {
+        "nombre": "",
+        "regalo": "Set de aretes",
+        "valorUSD": 15
+      },
+      {
+        "nombre": "",
+        "regalo": "Pañoleta de seda",
+        "valorUSD": 12
+      },
+      {
+        "nombre": "",
+        "regalo": "Caja de regalo sorpresa",
+        "valorUSD": 10
+      }
     ]
   },
   "productos": [
@@ -34,10 +54,24 @@
       "categoria": "Blusas",
       "precio": 1200,
       "descripcion": "Blusa suave y fresca, perfecta para el día a día.",
-      "caracteristicas": ["Tela ligera", "Cuello redondo", "Mangas cortas"],
-      "tallas": ["S", "M", "L", "XL"],
-      "colores": ["Rosa", "Blanco"],
-      "fotos": ["img/blusa-floral.jpg"],
+      "caracteristicas": [
+        "Tela ligera",
+        "Cuello redondo",
+        "Mangas cortas"
+      ],
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [
+        "Rosa",
+        "Blanco"
+      ],
+      "fotos": [
+        "img/blusa-floral.jpg"
+      ],
       "nuevo": true,
       "visible": true
     },
@@ -47,10 +81,23 @@
       "categoria": "Pantalones",
       "precio": 1800,
       "descripcion": "Corte amplio y elegante que estiliza la figura.",
-      "caracteristicas": ["Cintura alta", "Bolsillos laterales", "Caída fluida"],
-      "tallas": ["S", "M", "L"],
-      "colores": ["Negro", "Beige"],
-      "fotos": ["img/pantalon-palazzo.jpg"],
+      "caracteristicas": [
+        "Cintura alta",
+        "Bolsillos laterales",
+        "Caída fluida"
+      ],
+      "tallas": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colores": [
+        "Negro",
+        "Beige"
+      ],
+      "fotos": [
+        "img/pantalon-palazzo.jpg"
+      ],
       "nuevo": true,
       "visible": true
     },
@@ -60,10 +107,24 @@
       "categoria": "Vestidos",
       "precio": 2400,
       "descripcion": "Vestido midi con cinturón, ideal para salidas especiales.",
-      "caracteristicas": ["Cinturón incluido", "Largo midi", "Manga 3/4"],
-      "tallas": ["S", "M", "L", "XL"],
-      "colores": ["Verde oliva", "Negro"],
-      "fotos": ["img/vestido-midi.jpg"],
+      "caracteristicas": [
+        "Cinturón incluido",
+        "Largo midi",
+        "Manga 3/4"
+      ],
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [
+        "Verde oliva",
+        "Negro"
+      ],
+      "fotos": [
+        "img/vestido-midi.jpg"
+      ],
       "nuevo": false,
       "visible": true
     },
@@ -73,10 +134,22 @@
       "categoria": "Conjuntos",
       "precio": 2000,
       "descripcion": "Top y short a juego para entrenar o caminar con estilo.",
-      "caracteristicas": ["Tela elástica", "Cómodo para el deporte"],
-      "tallas": ["S", "M", "L"],
-      "colores": ["Lila", "Gris"],
-      "fotos": ["img/conjunto-deportivo.jpg"],
+      "caracteristicas": [
+        "Tela elástica",
+        "Cómodo para el deporte"
+      ],
+      "tallas": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colores": [
+        "Lila",
+        "Gris"
+      ],
+      "fotos": [
+        "img/conjunto-deportivo.jpg"
+      ],
       "nuevo": false,
       "visible": true
     }
