@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panel Vocca</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">Panel</span>
+    <a href="index.html">Ver tienda →</a>
+  </header>
+
+  <main>
+    <div id="login" class="box">
+      <h2>Entrar al panel</h2>
+      <label>Clave</label>
+      <input id="clave" type="password" autocomplete="current-password">
+      <button class="btn block" id="entrar">Entrar</button>
+      <div id="errLogin" class="error"></div>
+    </div>
+
+    <div id="panel" class="hidden">
+      <p id="estado" class="sub"></p>
+      <div class="chips">
+        <button class="chip activo" data-tab="tienda">Tienda</button>
+        <button class="chip" data-tab="productos">Productos</button>
+        <button class="chip" data-tab="clientes">Clientes del mes</button>
+        <button class="chip" data-tab="ventas">Ventas</button>
+        <button class="chip" data-tab="publicar">Publicar</button>
+      </div>
+
+      <section id="tab-tienda"></section>
+      <section id="tab-productos" class="hidden"></section>
+      <section id="tab-clientes" class="hidden"></section>
+      <section id="tab-ventas" class="hidden"></section>
+
+      <section id="tab-publicar" class="hidden">
+        <div class="box">
+          <h3>Publicar cambios</h3>
+          <ol>
+            <li>Pulsa <b>Descargar tienda.json</b>.</li>
+            <li>En GitHub, entra a tu repositorio, a la carpeta <b>data</b>, y pulsa <b>Add file → Upload files</b>.</li>
+            <li>Sube <b>tienda.json</b>. Si GitHub pregunta, acepta reemplazar el archivo. Pulsa <b>Commit changes</b>.</li>
+            <li>Espera uno o dos minutos y abre la tienda para ver los cambios.</li>
+          </ol>
+          <p class="sub">Las fotos nuevas se suben a la carpeta <b>img</b> del mismo modo. El nombre del archivo debe ser igual al que escribiste en el producto (ej: img/blusa-floral.jpg).</p>
+          <button class="btn block" id="descargar">Descargar tienda.json</button>
+          <button class="btn sec block" id="restablecer" style="margin-top:10px">Descartar cambios no publicados</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

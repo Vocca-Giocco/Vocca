@@ -1,0 +1,13 @@
+{
+  "name": "Vocca",
+  "short_name": "Vocca",
+  "description": "Ropa con estilo para mujer",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#c2185b",
+  "icons": [
+    { "src": "img/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
