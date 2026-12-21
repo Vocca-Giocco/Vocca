@@ -1,24 +1,24 @@
 {
   "clave": "joseylizseaman",
   "tienda": {
-    "nombre": "WFitLife",
-    "eslogan": "Bonita & Saludable",
-    "bannerAviso": "🌸 Envíos a domicilio y recogida en tienda",
+    "nombre": "Gea's ",
+    "eslogan": "Hoy digamos al espejo, \"Soy Bonita e inalcanzable\".",
+    "bannerAviso": "🌸 Tenemos Envíos a domicilio. Si desea puede venir solo a recoger su compra \"no tenemos probador\"",
     "moneda": "USD",
     "porcentajeTransferencia": 30,
-    "envioEfectivo": 200,
+    "envioEfectivo": 1200,
     "direccion": "Maloja #212/Manrrique & Campanario/Centro Habana",
     "horario": "Lunes a sábado, 9:00 am – 6:00 pm",
-    "telefono": "+53 63194528",
+    "telefono": "5363194528",
     "whatsapp": {
-      "dueno": "+53 63194020",
-      "gestor": "",
-      "mensajero": "+53 53815725"
+      "dueno": "5363194020",
+      "gestor": "5363194528",
+      "mensajero": "5353815725"
     }
   },
   "clientesDelMes": {
     "mes": "Noviembre 2026",
-    "reglas": "Cada mes premiamos a nuestras 5 clientas más fieles según sus compras entregadas. Los regalos se entregan junto con su pedido.",
+    "reglas": "Cada mes premiamos a nuestras 5 clientas más fieles según sus compras entregadas. Los regalos se entregan junto con su 5to pedido.",
     "ganadores": [
       {
         "nombre": "",
@@ -37,7 +37,7 @@
       },
       {
         "nombre": "",
-        "regalo": "Pañoleta de seda",
+        "regalo": "Anillo",
         "valorUSD": 12
       },
       {
@@ -130,22 +130,23 @@
     },
     {
       "id": "p4",
-      "nombre": "Conjunto deportivo",
-      "categoria": "Conjuntos",
-      "precio": 2000,
-      "descripcion": "Top y short a juego para entrenar o caminar con estilo.",
+      "nombre": "Pantaloneta/Licrada Campana",
+      "categoria": "Licras",
+      "precio": 10,
+      "descripcion": "",
       "caracteristicas": [
+        "Levanta glúteos",
         "Tela elástica",
-        "Cómodo para el deporte"
+        "Cómodo para el deporte",
+        "No transparenta"
       ],
       "tallas": [
+        "UNITALLA",
         "S",
-        "M",
-        "L"
+        "M"
       ],
       "colores": [
-        "Lila",
-        "Gris"
+        "Rojo"
       ],
       "fotos": [
         "img/FB_IMG_1771533152301.jpg"
@@ -176,7 +177,7 @@
         "Carmelita"
       ],
       "fotos": [
-        "img/file_00000000466481f59d0ca492d7e1d754.png"
+        "file_00000000466481f59d0ca492d7e1d754.png"
       ],
       "nuevo": true,
       "visible": true
