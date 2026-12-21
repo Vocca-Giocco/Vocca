@@ -65,7 +65,7 @@ label{font-size:14px;font-weight:600;display:block}
 .error{color:#c62828;font-size:14px;margin:-4px 0 10px}
 
 .galeria{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin:0 -16px;padding:0 16px}
-.galeria img{flex:0 0 85%;scroll-snap-align:center;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radio);background:var(--rosa-suave)}
+.galeria img{flex:0 0 80%;height:auto;max-height:65vh;object-fit:contain;scroll-snap-align:center;border-radius:var(--radio);background:var(--rosa-suave)}
 .medalla{font-size:22px;margin-right:8px}
 
 .modal{position:fixed;inset:0;background:#0008;display:flex;align-items:flex-end;justify-content:center;z-index:20}
