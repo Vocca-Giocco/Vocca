@@ -1,23 +1,310 @@
 {
   "clave": "joseylizseaman",
   "tienda": {
-    "nombre": "Gea's ",
+    "nombre": "XtraVaganchi",
     "eslogan": "Hoy digamos al espejo, \"Soy Bonita e inalcanzable\".",
     "bannerAviso": "🌸 Tenemos Envíos a domicilio. Si desea puede venir solo a recoger su compra \"no tenemos probador\"",
-    "moneda": "USD",
-    "porcentajeTransferencia": 30,
-    "envioEfectivo": 1200,
+    "porcentajeTransferencia": 0,
+    "tasaCUP": 970,
     "direccion": "Maloja #212/Manrrique & Campanario/Centro Habana",
     "horario": "Lunes a sábado, 9:00 am – 6:00 pm",
     "telefono": "5363194528",
     "whatsapp": {
-      "dueno": "5363194020",
+      "dueno": "5363194528",
       "gestor": "5363194528",
       "mensajero": "5353815725"
+    },
+    "moneda": "USD",
+    "envioEfectivo": 1200
+  },
+  "zonas": [
+    {
+      "grupo": "Centro Habana",
+      "nombre": "Centro Habana",
+      "precio": 800
+    },
+    {
+      "grupo": "Habana Vieja",
+      "nombre": "Habana Vieja",
+      "precio": 1000
+    },
+    {
+      "grupo": "Vedado",
+      "nombre": "Vedado hasta Paseo",
+      "precio": 1200
+    },
+    {
+      "grupo": "Vedado",
+      "nombre": "Vedado después de Paseo",
+      "precio": 1500
+    },
+    {
+      "grupo": "Vedado",
+      "nombre": "Nuevo Vedado",
+      "precio": 1600
+    },
+    {
+      "grupo": "Cerro",
+      "nombre": "Cerro hasta Vía Blanca",
+      "precio": 1200
+    },
+    {
+      "grupo": "Cerro",
+      "nombre": "Palatino",
+      "precio": 1600
+    },
+    {
+      "grupo": "Cerro",
+      "nombre": "Reparto Martí / Casino Deportivo",
+      "precio": 2000
+    },
+    {
+      "grupo": "Playa",
+      "nombre": "Kholy / Puente de Hierro hasta 42",
+      "precio": 2000
+    },
+    {
+      "grupo": "Playa",
+      "nombre": "Desde 42 hasta 84",
+      "precio": 2500
+    },
+    {
+      "grupo": "Playa",
+      "nombre": "Paradero de Playa (84 a 120)",
+      "precio": 3000
+    },
+    {
+      "grupo": "Playa",
+      "nombre": "Náutico / Flores",
+      "precio": 3200
+    },
+    {
+      "grupo": "Playa",
+      "nombre": "Siboney",
+      "precio": 3500
+    },
+    {
+      "grupo": "Playa",
+      "nombre": "Jaimanitas / Santa Fe",
+      "precio": 4000
+    },
+    {
+      "grupo": "Marianao",
+      "nombre": "Hasta 114",
+      "precio": 2500
+    },
+    {
+      "grupo": "Marianao",
+      "nombre": "Desde 114 al puente de La Lisa",
+      "precio": 3000
+    },
+    {
+      "grupo": "La Lisa",
+      "nombre": "Puente de La Lisa hasta 198",
+      "precio": 3500
+    },
+    {
+      "grupo": "La Lisa",
+      "nombre": "San Agustín",
+      "precio": 3500
+    },
+    {
+      "grupo": "La Lisa",
+      "nombre": "Arroyo Arenas",
+      "precio": 4000
+    },
+    {
+      "grupo": "La Lisa",
+      "nombre": "Novia del Mediodía",
+      "precio": 4000
+    },
+    {
+      "grupo": "La Lisa",
+      "nombre": "Punta Brava",
+      "precio": 5000
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Alta Habana / 100 y Vento",
+      "precio": 2200
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Aldabó / Capdevila",
+      "precio": 2600
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Cujae",
+      "precio": 2600
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "La Fortuna / Fontanar",
+      "precio": 3000
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Calabazar",
+      "precio": 3400
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Abel Santamaría / Aeropuerto / Río Verde",
+      "precio": 3500
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Lugardita / Wajay",
+      "precio": 4000
+    },
+    {
+      "grupo": "Boyeros",
+      "nombre": "Mulgoba / Santiago de las Vegas",
+      "precio": 4500
+    },
+    {
+      "grupo": "Arroyo Naranjo",
+      "nombre": "Naranjito / Miraflores / Los Pinos / La Palma / Víbora Park",
+      "precio": 2200
+    },
+    {
+      "grupo": "Arroyo Naranjo",
+      "nombre": "Vieja Linda / Poey / Arday / Callejas",
+      "precio": 2500
+    },
+    {
+      "grupo": "Arroyo Naranjo",
+      "nombre": "Mantilla / Párraga / Capri / Güinera",
+      "precio": 3000
+    },
+    {
+      "grupo": "Arroyo Naranjo",
+      "nombre": "Calvario",
+      "precio": 3300
+    },
+    {
+      "grupo": "Arroyo Naranjo",
+      "nombre": "Eléctrico",
+      "precio": 3500
+    },
+    {
+      "grupo": "10 de Octubre",
+      "nombre": "Luyanó",
+      "precio": 1400
+    },
+    {
+      "grupo": "10 de Octubre",
+      "nombre": "Santo Suárez / Lawton",
+      "precio": 1600
+    },
+    {
+      "grupo": "10 de Octubre",
+      "nombre": "Víbora",
+      "precio": 1800
+    },
+    {
+      "grupo": "10 de Octubre",
+      "nombre": "Mónaco / Sevillano",
+      "precio": 2000
+    },
+    {
+      "grupo": "San Miguel del Padrón",
+      "nombre": "Virgen del Camino / Barrio Obrero",
+      "precio": 2000
+    },
+    {
+      "grupo": "San Miguel del Padrón",
+      "nombre": "San Francisco de Paula",
+      "precio": 3500
+    },
+    {
+      "grupo": "Guanabacoa",
+      "nombre": "Reparto Mañana / Anfiteatro",
+      "precio": 2500
+    },
+    {
+      "grupo": "Guanabacoa",
+      "nombre": "El Chibás",
+      "precio": 2800
+    },
+    {
+      "grupo": "Guanabacoa",
+      "nombre": "La Hata / El Naranjo / Dbeche / Roble",
+      "precio": 3000
+    },
+    {
+      "grupo": "Habana del Este",
+      "nombre": "Regla",
+      "precio": 2000
+    },
+    {
+      "grupo": "Habana del Este",
+      "nombre": "Casa Blanca",
+      "precio": 3000
+    },
+    {
+      "grupo": "Habana del Este",
+      "nombre": "Bahía",
+      "precio": 2600
+    },
+    {
+      "grupo": "Habana del Este",
+      "nombre": "Villa Panamericana / Cojímar",
+      "precio": 3000
+    },
+    {
+      "grupo": "Habana del Este",
+      "nombre": "Guanabo",
+      "precio": 8000
+    },
+    {
+      "grupo": "Alamar",
+      "nombre": "Hasta la curva",
+      "precio": 3000
+    },
+    {
+      "grupo": "Alamar",
+      "nombre": "Después de la curva hasta Micro X",
+      "precio": 3500
+    }
+  ],
+  "normas": [
+    "Los precios de los tramos pueden cambiar, previo aviso.",
+    "Fuera de estas zonas, la mensajería se calcula por kilómetro a 250 CUP.",
+    "Cuando llueve no se reparte",
+    "No se sube mercancía a los edificios ni a los pasillos.",
+    "La moto no se puede quedar sola."
+  ],
+  "semana": {
+    "escandalo": {
+      "titulo": "Escándalo de la semana",
+      "texto": "Aquí va el tema del momento. Cámbialo cada semana desde el panel."
+    },
+    "receta": {
+      "titulo": "Receta de la semana",
+      "ingredientes": [
+        "1 plátano maduro",
+        "1 taza de avena",
+        "1 taza de leche",
+        "1 cucharada de miel"
+      ],
+      "pasos": [
+        "Licúa todo hasta que quede suave.",
+        "Sírvelo frío, ideal después de entrenar."
+      ]
+    },
+    "salud": {
+      "titulo": "Consejo de salud",
+      "texto": "Toma agua durante el día, aunque no tengas sed. Tu cuerpo lo agradece, sobre todo si entrenas."
+    },
+    "belleza": {
+      "titulo": "Tip de belleza",
+      "texto": "Hidrata tu piel todos los días, incluso cuando hace calor. Una crema ligera basta."
     }
   },
   "clientesDelMes": {
-    "mes": "Noviembre 2026",
+    "mes": "Enero 2027",
     "reglas": "Cada mes premiamos a nuestras 5 clientas más fieles según sus compras entregadas. Los regalos se entregan junto con su 5to pedido.",
     "ganadores": [
       {
@@ -49,15 +336,8 @@
   },
   "productos": [
     {
-      "id": "p1",
-      "nombre": "Blusa floral de verano",
-      "categoria": "Blusas",
-      "precio": 1200,
-      "descripcion": "Blusa suave y fresca, perfecta para el día a día.",
-      "caracteristicas": [
-        "Tela ligera",
-        "Cuello redondo",
-        "Mangas cortas"
+      "fotos": [
+        "img/blusaencajenegraenteriza.png"
       ],
       "tallas": [
         "S",
@@ -66,25 +346,28 @@
         "XL"
       ],
       "colores": [
+        "Negro",
         "Rosa",
-        "Blanco"
+        "Blanco",
+        "Beige",
+        "AzulClaro"
       ],
-      "fotos": [
-        "img/blusa-floral.jpg"
+      "caracteristicas": [
+        "Tela elastizada",
+        "Tela ligera de encaje"
       ],
-      "nuevo": true,
-      "visible": true
+      "visible": true,
+      "vendidos": 10,
+      "fechaAlta": "2026-12-25",
+      "id": "p1",
+      "nombre": "Blusa/Top de Encaje largo",
+      "categoria": "Blusas, Tops",
+      "precio": 4,
+      "descripcion": "De esas que resuelven. Para cualquier salida"
     },
     {
-      "id": "p2",
-      "nombre": "Pantalón palazzo",
-      "categoria": "Pantalones",
-      "precio": 1800,
-      "descripcion": "Corte amplio y elegante que estiliza la figura.",
-      "caracteristicas": [
-        "Cintura alta",
-        "Bolsillos laterales",
-        "Caída fluida"
+      "fotos": [
+        "img/blusasheindibujosblanca.jpg"
       ],
       "tallas": [
         "S",
@@ -92,25 +375,24 @@
         "L"
       ],
       "colores": [
-        "Negro",
-        "Beige"
+        "Blanco"
       ],
-      "fotos": [
-        "img/pantalon-palazzo.jpg"
+      "caracteristicas": [
+        "Top",
+        "Caída fluida"
       ],
-      "nuevo": true,
-      "visible": true
+      "visible": true,
+      "vendidos": 3,
+      "fechaAlta": "2026-12-25",
+      "id": "p2",
+      "nombre": "Blusa/top Diseño Graffiti",
+      "categoria": "Blusas",
+      "precio": 4,
+      "descripcion": "Corte amplio que estiliza la figura."
     },
     {
-      "id": "p3",
-      "nombre": "Vestido midi",
-      "categoria": "Vestidos",
-      "precio": 2400,
-      "descripcion": "Vestido midi con cinturón, ideal para salidas especiales.",
-      "caracteristicas": [
-        "Cinturón incluido",
-        "Largo midi",
-        "Manga 3/4"
+      "fotos": [
+        "img/vestido-midi.jpg"
       ],
       "tallas": [
         "S",
@@ -122,23 +404,24 @@
         "Verde oliva",
         "Negro"
       ],
-      "fotos": [
-        "img/vestido-midi.jpg"
+      "caracteristicas": [
+        "Cinturón incluido",
+        "Largo midi",
+        "Manga 3/4"
       ],
-      "nuevo": false,
-      "visible": true
+      "visible": true,
+      "vendidos": 0,
+      "fechaAlta": "",
+      "id": "p3",
+      "nombre": "Vestido midi",
+      "categoria": "Vestidos",
+      "precio": 2400,
+      "descripcion": "Vestido midi con cinturón, ideal para salidas especiales.",
+      "nuevo": false
     },
     {
-      "id": "p4",
-      "nombre": "Pantaloneta/Licrada Campana",
-      "categoria": "Licras",
-      "precio": 10,
-      "descripcion": "",
-      "caracteristicas": [
-        "Levanta glúteos",
-        "Tela elástica",
-        "Cómodo para el deporte",
-        "No transparenta"
+      "fotos": [
+        "img/FB_IMG_1771533152301.jpg"
       ],
       "tallas": [
         "UNITALLA",
@@ -148,23 +431,25 @@
       "colores": [
         "Rojo"
       ],
-      "fotos": [
-        "img/FB_IMG_1771533152301.jpg"
+      "caracteristicas": [
+        "Levanta glúteos",
+        "Tela elástica",
+        "Cómodo para el deporte",
+        "No transparenta"
       ],
-      "nuevo": true,
-      "visible": true
+      "visible": true,
+      "vendidos": 0,
+      "fechaAlta": "",
+      "id": "p4",
+      "nombre": "Pantaloneta/Licrada Campana",
+      "categoria": "Licras",
+      "precio": 10,
+      "descripcion": "",
+      "nuevo": true
     },
     {
-      "id": "p1797807424343",
-      "nombre": "Conjunto Deportivo Abrigo de Guanteras y Licra larga",
-      "categoria": "Conjuntos, deportivos",
-      "precio": 25,
-      "descripcion": "Abrigo tipo top, con zipper y Guanteras incluidas en cada manga + Licra Larga elastizada",
-      "caracteristicas": [
-        "2 piezas",
-        "Tela Gruesa",
-        "No transparenta",
-        "Tela transpirable"
+      "fotos": [
+        "file_00000000466481f59d0ca492d7e1d754.png"
       ],
       "tallas": [
         "M",
@@ -176,11 +461,20 @@
         "Rojo vino",
         "Carmelita"
       ],
-      "fotos": [
-        "img/file_00000000466481f59d0ca492d7e1d754.png"
+      "caracteristicas": [
+        "2 piezas",
+        "Tela Gruesa",
+        "No transparenta",
+        "Tela transpirable"
       ],
-      "nuevo": true,
-      "visible": true
+      "visible": true,
+      "vendidos": 15,
+      "fechaAlta": "2026-12-25",
+      "id": "p1797807424343",
+      "nombre": "Conjunto Deportivo Abrigo de Guanteras y Licra larga",
+      "categoria": "Conjuntos, deportivos",
+      "precio": 25,
+      "descripcion": "Abrigo tipo top, con zipper y Guanteras incluidas en cada manga + Licra Larga elastizada"
     }
   ]
 }
