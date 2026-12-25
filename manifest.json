@@ -1,13 +1,11 @@
 {
-  "name": "Vocca",
-  "short_name": "Vocca",
-  "description": "Ropa con estilo para mujer",
+  "name": "Tienda",
+  "short_name": "Tienda",
+  "description": "Fitness y estilo para tu día a día",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fff8fb",
-  "theme_color": "#c2185b",
-  "icons": [
-    { "src": "img/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
-  ]
+  "background_color": "#faf7f5",
+  "theme_color": "#141414",
+  "icons": [{ "src": "img/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }

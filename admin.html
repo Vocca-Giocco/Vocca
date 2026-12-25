@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Panel Vocca</title>
+  <title>Panel</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="panel-body">
   <header class="top">
     <span class="logo">Panel</span>
     <a href="index.html">Ver tienda →</a>
@@ -27,13 +27,17 @@
       <div class="chips">
         <button class="chip activo" data-tab="tienda">Tienda</button>
         <button class="chip" data-tab="productos">Productos</button>
-        <button class="chip" data-tab="clientes">Clientes del mes</button>
+        <button class="chip" data-tab="envios">Envíos</button>
+        <button class="chip" data-tab="semana">Semana</button>
+        <button class="chip" data-tab="clientes">Clientes</button>
         <button class="chip" data-tab="ventas">Ventas</button>
         <button class="chip" data-tab="publicar">Publicar</button>
       </div>
 
       <section id="tab-tienda"></section>
       <section id="tab-productos" class="hidden"></section>
+      <section id="tab-envios" class="hidden"></section>
+      <section id="tab-semana" class="hidden"></section>
       <section id="tab-clientes" class="hidden"></section>
       <section id="tab-ventas" class="hidden"></section>
 
@@ -42,11 +46,11 @@
           <h3>Publicar cambios</h3>
           <ol>
             <li>Pulsa <b>Descargar tienda.json</b>.</li>
-            <li>En GitHub, entra a tu repositorio, a la carpeta <b>data</b>, y pulsa <b>Add file → Upload files</b>.</li>
-            <li>Sube <b>tienda.json</b>. Si GitHub pregunta, acepta reemplazar el archivo. Pulsa <b>Commit changes</b>.</li>
+            <li>En GitHub entra a la carpeta <b>data</b> y sube el archivo, reemplazando el anterior.</li>
+            <li>Confirma con <b>Commit changes</b>.</li>
             <li>Espera uno o dos minutos y abre la tienda para ver los cambios.</li>
           </ol>
-          <p class="sub">Las fotos nuevas se suben a la carpeta <b>img</b> del mismo modo. El nombre del archivo debe ser igual al que escribiste en el producto (ej: img/blusa-floral.jpg).</p>
+          <p class="sub">Las fotos se suben a la carpeta <b>img</b> con el mismo nombre que escribiste en el campo Fotos del producto.</p>
           <button class="btn block" id="descargar">Descargar tienda.json</button>
           <button class="btn sec block" id="restablecer" style="margin-top:10px">Descartar cambios no publicados</button>
         </div>
@@ -54,6 +58,7 @@
     </div>
   </main>
 
+  <script src="config.js"></script>
   <script src="admin.js"></script>
 </body>
 </html>
